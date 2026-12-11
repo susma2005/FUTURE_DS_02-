@@ -1,0 +1,35 @@
+
+CUSTOMER RETENTION & CHURN ANALYSIS REPORT
+==========================================
+
+1. Total Customers: 7043
+
+2. Churned Customers: 1869
+
+3. Retained Customers: 5174
+
+4. Customer Churn Rate: 26.54%
+
+5. Customer Retention Rate: 73.46%
+
+6. Contract with Highest Churn:
+   Month-to-month
+
+7. Internet Service with Highest Churn:
+   Fiber optic
+
+BUSINESS RECOMMENDATIONS
+==========================================
+
+1. Offer discounts to long-term customers.
+2. Improve customer service.
+3. Provide attractive subscription plans.
+4. Identify customers who may leave.
+5. Collect customer feedback regularly.
+
+CONCLUSION
+==========================================
+
+Customer churn analysis helps businesses
+understand customer behavior and improve
+customer retention.
